@@ -5,7 +5,7 @@ Welcome to the Binary-hacking-assets wiki!
 # List of contents
 - [Info about binary : A start]()
 - [Tutorials](https://github.com/Shiny-Miner/Binary-hacking-assets/wiki/Tutorials)
-- [Important tricks and hacks]()
+- [Important tricks and hacks](https://github.com/Shiny-Miner/Binary-hacking-assets/wiki/Important-tricks-and-hacks)
 - [Links to patches]()
 - [Some C for new gen]()
 
