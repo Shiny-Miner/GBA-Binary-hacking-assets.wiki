@@ -18,6 +18,7 @@ A team cannot succeed if the one who actually wants to create a rom hack put eff
 Idk what's the criteria for top for you. Mine is the good rom hack makers. I consider the ones : Skeli (Pokemon Unbound), WestlyFG (Pokemon Light Platinum), Koolboyman (Pokemon Prism), Crizzle (Pokemon Korosu), FBI/Bluh (Pokemon Crown). 
 # Learning to create resources?
 # Best platform to connect with other rom hackers + doubts?
-discord is worth it. You can join server for hex mainiac advance, 
+discord is worth it. You can join server for hex mainiac advance, Pokecommunity, whackahack, pokemon unbound and The Code Mining Hub
 # Power to learn more?
+Go Ahead!
 # Master level hacking ft. Shiny Miner (for rom hackers experienced 2-3 yrs)
