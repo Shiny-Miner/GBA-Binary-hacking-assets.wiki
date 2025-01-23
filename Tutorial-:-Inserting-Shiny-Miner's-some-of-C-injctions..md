@@ -77,4 +77,11 @@ Click next and we're done just click finish and move to step 5.
 - by default, so you can try pasting it.
 - Here are mine
 ![image](https://github.com/user-attachments/assets/4669c3b2-1052-4931-932e-84a5847039d7)
-- now we click Ok, ok to the two boxes 
+- now we click Ok, ok to the two boxes and restart our pc, it is important.
+- Now move to step 7 which is our testing step.
+#### Step 7: Testing the tools after restart
+- Let's download any C injction, for testing i download my Main Menu HGSS one
+link : https://github.com/Shiny-Miner/C-injections-FR/tree/Main-Menu-HGSS
+- we download it like this (just click th download zip)
+![image](https://github.com/user-attachments/assets/18e6d384-e2ad-4b3c-9b70-e4cf386a87fe)
+- Now extract the folder and put a rom named BPRE0.gba in it.
