@@ -32,4 +32,14 @@ This is how it looks from inside
 - Now we finally get the install page, just click install and let it finish. Close it after it finishes.
 ![image](https://github.com/user-attachments/assets/e8e9d8b5-8900-4181-b86d-b5b6b28005c4)
 - now it will get installed and move to step 4.
-#### Step 4: 
+#### Step 4: Install the devkitProUpdater-3.0.3.exe (Its our devkitpro + devkitarm)
+- This is how the screen pops
+![image](https://github.com/user-attachments/assets/addd5596-1cd9-4d5e-98b6-81fb3d87eee3)
+- Click next
+- Select "Keep downloaded files" and click next
+![image](https://github.com/user-attachments/assets/0a3e9198-8610-450b-9e79-ac2e34c6feb1)
+- Unselect everything else and just let the GBA development be selected here and click next again.
+![image](https://github.com/user-attachments/assets/a0075710-7b78-4f51-9b58-a3f2236af90b)
+- Let the installation process be complete. Its a very time taking one. Be patient and wait until it finishes (takes about 1 GB xD)
+![image](https://github.com/user-attachments/assets/85f186ca-97d6-421b-b4f9-ab154323ba81)
+Click next and we're done just click finish and move to step 6.
