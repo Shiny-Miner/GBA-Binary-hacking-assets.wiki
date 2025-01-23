@@ -108,7 +108,7 @@ At line:1 char:1") then you need to retry step 5 or contact me on discord.
 - Yay our injection compiled. Let's test it (wee open the test.gba in build folder to test it)
 ![image](https://github.com/user-attachments/assets/4445fe1e-b720-4166-a06f-e8dce6872d3f)
 - So this is it.
-# Everytime you need to compile these type of C injections, You need to open th powershell window using shift and right click, put a BPRE0.gba and just type make and then enter. That's it. Thanks to anybody who followed this tutorial. For help refer m on discord.
+# Everytime you need to compile these type of C injections, You need to open th powershell window using shift and right click, put a BPRE0.gba and just type make and then enter. That's it. Thanks to anybody who followed this tutorial. For help refer me on discord.
 
 
 
