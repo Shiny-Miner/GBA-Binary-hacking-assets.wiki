@@ -85,3 +85,9 @@ link : https://github.com/Shiny-Miner/C-injections-FR/tree/Main-Menu-HGSS
 - we download it like this (just click th download zip)
 ![image](https://github.com/user-attachments/assets/18e6d384-e2ad-4b3c-9b70-e4cf386a87fe)
 - Now extract the folder and put a rom named BPRE0.gba in it.
+![image](https://github.com/user-attachments/assets/4ae900a7-6979-4e76-af13-12a019700d8e)
+- Now press shift and right click at the same time to see a menu like this
+![image](https://github.com/user-attachments/assets/71bb7bdf-352f-400b-82cb-6aff15c9403d)
+- Click 'open powershell window here' and this opens up
+![image](https://github.com/user-attachments/assets/f5649b8d-4f47-4ca2-ba1c-a820885676ab)
+
