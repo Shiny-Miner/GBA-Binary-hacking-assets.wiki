@@ -22,7 +22,7 @@ This is how it looks from inside
 ![image](https://github.com/user-attachments/assets/a456a847-e206-4ce5-8673-d3daca4e86a4)
 - Accept and next again.
 ![image](https://github.com/user-attachments/assets/66153970-53a3-4b50-b6e7-0aeda12e16a9)
-- Remember the path where it is being stored or save that address somewhere ( we need it in end) and click next again1
+- Remember the path where it is being stored or save that address somewhere ( we need it in end, by default its C\Program files (x86)\GNU) and click next again1
 - Let the binaries and documentation be selectd and click next.
 ![image](https://github.com/user-attachments/assets/55620d86-9278-4fc2-8cb7-015495544b3c)
 - Let the "don't create start menu folder" be ticked and click next
@@ -42,4 +42,25 @@ This is how it looks from inside
 ![image](https://github.com/user-attachments/assets/a0075710-7b78-4f51-9b58-a3f2236af90b)
 - Let the installation process be complete. Its a very time taking one. Be patient and wait until it finishes (takes about 1 GB xD)
 ![image](https://github.com/user-attachments/assets/85f186ca-97d6-421b-b4f9-ab154323ba81)
-Click next and we're done just click finish and move to step 6.
+Click next and we're done just click finish and move to step 5.
+#### Step 5: Copy paste the "armips" named folder to local disk C.
+- copy the armips folder
+![image](https://github.com/user-attachments/assets/1c06f4c5-3515-4c3d-b939-a40dd498f6f8)
+- goto local disk C and paste it
+![image](https://github.com/user-attachments/assets/7dd5d997-9fc9-43df-93ce-64095c989344)
+- move to step 6.
+#### Step 6: This is very crutial step, we're going to give path variables to the system so that these tools are executable by cmd.exe or powershell.
+- Go to this pc
+![image](https://github.com/user-attachments/assets/a44908d9-b565-43bf-97fe-83695168c2d5)
+- Right click and select properties
+![image](https://github.com/user-attachments/assets/ca81f69f-90d5-4129-9b9b-f24207dd70fb)
+- Go to advanced system settings
+![image](https://github.com/user-attachments/assets/63bce88c-ab9e-4e90-add2-63b89e2535ba)
+- Click enviroment variables
+![image](https://github.com/user-attachments/assets/d61bdf98-3d91-4e03-921b-87d615e30be8)
+- Under system variables scroll a bit down and select PATH
+![image](https://github.com/user-attachments/assets/df062056-1314-4bdf-b97d-fe8e7d430983)
+- Click edit
+![image](https://github.com/user-attachments/assets/a60055c3-309e-4bd0-9624-2631fcc4347d)
+![image](https://github.com/user-attachments/assets/595a1a29-41fb-4ae5-9576-cf14e778fddc)
+- Now we start adding our variables one by one (giving Path to our tool's bin folder)
