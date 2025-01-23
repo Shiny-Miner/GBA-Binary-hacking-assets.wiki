@@ -90,4 +90,22 @@ link : https://github.com/Shiny-Miner/C-injections-FR/tree/Main-Menu-HGSS
 ![image](https://github.com/user-attachments/assets/71bb7bdf-352f-400b-82cb-6aff15c9403d)
 - Click 'open powershell window here' and this opens up
 ![image](https://github.com/user-attachments/assets/f5649b8d-4f47-4ca2-ba1c-a820885676ab)
+- First we check if our tools are there working/path given correctly or not
+- write "gbagfx" in the powershell window and the output should be this:
+![image](https://github.com/user-attachments/assets/d9082d08-91bd-4e3c-90f9-892af865bfda)
+- if the output is this then your gbagfx is working fine and if this is not the output (somelthing like "The term 'gbagx' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1") then you need to retry step 5 or contact me on discord.
+- now wriite "preproc" and the output should be this
+![image](https://github.com/user-attachments/assets/bfe241a7-932f-4c1e-b907-247cb72b6dba)
+- do same as above if the output is an error
+- use armips and the output should be this
+![image](https://github.com/user-attachments/assets/be83947f-c15e-44d9-b2dc-8a1a7ffedb70)
+- do same as above mentioned if this not works
+- now we finally type "make" and click enter (if this command does not work then your GNU make path is different)
+### NOTE : Everytime you need you compile injections after this tutorial you'll need to follow the open powershell step , put a BPRE0.gba step and write "make" only 
+![image](https://github.com/user-attachments/assets/f87b6ff4-17e5-4ece-ae7c-d3b17319fa4f)
+- Yay our injection compiled. Let's test it
+
+
 
