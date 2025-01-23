@@ -64,3 +64,17 @@ Click next and we're done just click finish and move to step 5.
 ![image](https://github.com/user-attachments/assets/a60055c3-309e-4bd0-9624-2631fcc4347d)
 ![image](https://github.com/user-attachments/assets/595a1a29-41fb-4ae5-9576-cf14e778fddc)
 - Now we start adding our variables one by one (giving Path to our tool's bin folder)
+- Click new and start adding, our first tool is GNU make
+![Untitled](https://github.com/user-attachments/assets/2499d445-d67b-40fb-abcf-d4952ffd1329)
+- Write the path that i said to keep safe somewhere mine is : 
+##### C:\Program Files (x86)\Gnu\bin  
+- copy paste this one if its same (remember we give path to the bin folder as it contains our needed part)
+- do same, click new and add path 
+##### C:\armips
+- no need to add \bin here as there is no folder like that
+- lastly we give path for devkitarm so click new and paste the path where you devitarm's bin folder is, probably it is:
+##### C:\Users\admn\Downloads\Ray\devkitPro\devkitARM\bin
+- by default, so you can try pasting it.
+- Here are mine
+![image](https://github.com/user-attachments/assets/4669c3b2-1052-4931-932e-84a5847039d7)
+- now we click Ok, ok to the two boxes 
