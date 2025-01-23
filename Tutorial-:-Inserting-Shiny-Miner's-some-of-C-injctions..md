@@ -105,7 +105,10 @@ At line:1 char:1") then you need to retry step 5 or contact me on discord.
 - now we finally type "make" and click enter (if this command does not work then your GNU make path is different)
 ### NOTE : Everytime you need you compile injections after this tutorial you'll need to follow the open powershell step , put a BPRE0.gba step and write "make" only 
 ![image](https://github.com/user-attachments/assets/f87b6ff4-17e5-4ece-ae7c-d3b17319fa4f)
-- Yay our injection compiled. Let's test it
+- Yay our injection compiled. Let's test it (wee open the test.gba in build folder to test it)
+![image](https://github.com/user-attachments/assets/4445fe1e-b720-4166-a06f-e8dce6872d3f)
+- So this is it.
+# Everytime you need to compile these type of C injections, You need to open th powershell window using shift and right click, put a BPRE0.gba and just type make and then enter. That's it. Thanks to anybody who followed this tutorial. For help refer m on discord.
 
 
 
