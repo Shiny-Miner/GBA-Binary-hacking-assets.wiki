@@ -5,3 +5,9 @@ this is what we call acimut's code insertion template. To compile these type of 
 ### Pre-requisties:
 - Winrar
 #### Step 1: 
+- Download this folder : https://www.mediafire.com/file/ms8k8rbbuugej5w/Tools+install+pack.rar/file
+- unzip/extract it using winrar
+This is how it looks from inside
+![image](https://github.com/user-attachments/assets/33919797-3b52-4f83-aac4-c13fa3f84528)
+
+#### Step 2:
