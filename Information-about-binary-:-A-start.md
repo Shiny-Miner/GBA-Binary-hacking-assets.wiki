@@ -7,7 +7,10 @@ in Decomp rom hacking we get closer to C and try to create a whole rom from sour
 # Can I mix both?
 sorry, you cannot as both are very very different but you can choose one you adore and have fun. binary programming is still a bit behind caus we port codes from decomps you know xD.
 # Recommended ROM and some secret links?
+NOTE: I don't care whatever people say, don't read this if you want to be with rules about sharing roms, etc.
+I want to tell you that using Fire red 1.0 or 1636 fire red squireels is the best (not 1.1 version or emerald as they're out of findings and research scope in binary) and here i share you my link to download it! [Link](https://github.com/Shiny-Miner/FR-OptionMenu/blob/0e72191c580fdf058d5ec556fb9a81bcc1355a61/BPRE0.gba) Press Ctrl+shift+s or open the three dots and download this file. It is 1636 squirrels.
 # Rom bases, tools and engines?
+The most used engine is [Complete fire red upgrade] (https://github.com/Skeli789/Complete-Fire-Red-Upgrade) and [Dynamic pokemon expansion](https://github.com/Skeli789/Dynamic-Pokemon-Expansion) combo while using an all in one tool for making rom hacks which is [Hex maniac advance](https://github.com/haven1433/HexManiacAdvance/releases)
 # Where to start from?
 Start from mapping, even if your hack doesn't contain new mons its not a worrying thing but maps really make a rom hack heaven. Tiling improves your maps much more. You can try scripting after having a good experenc with mapping. Others thing include UI,overworlds,musics,features,buffers and trainers,teams.
 # Spices for a good rom hack?
@@ -17,8 +20,10 @@ A team cannot succeed if the one who actually wants to create a rom hack put eff
 # Who are the top rom hackers right now?
 Idk what's the criteria for top for you. Mine is the good rom hack makers. I consider the ones : Skeli (Pokemon Unbound), WestlyFG (Pokemon Light Platinum), Koolboyman (Pokemon Prism), Crizzle (Pokemon Korosu), FBI/Bluh (Pokemon Crown). 
 # Learning to create resources?
+To create resources for others means sharing and caring. Learning to create them is good. It is pretty natural to create resource yourself (like a graphic modification , etc).
 # Best platform to connect with other rom hackers + doubts?
-discord is worth it. You can join server for hex mainiac advance, Pokecommunity, whackahack, pokemon unbound and The Code Mining Hub
+Discord is worth it. You can join server for hex mainiac advance, Pokecommunity, whackahack, pokemon unbound and The Code Mining Hub
 # Power to learn more?
 Go Ahead!
 # Master level hacking ft. Shiny Miner (for rom hackers experienced 2-3 yrs)
+Continue to read here https://github.com/Shiny-Miner/Binary-from-scratch/blob/main/README.md
