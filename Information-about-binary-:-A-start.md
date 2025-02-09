@@ -11,6 +11,7 @@ NOTE: I don't care whatever people say, don't read this if you want to be with r
 I want to tell you that using Fire red 1.0 or 1636 fire red squireels is the best (not 1.1 version or emerald as they're out of findings and research scope in binary) and here i share you my link to download it! [Link](https://github.com/Shiny-Miner/FR-OptionMenu/blob/0e72191c580fdf058d5ec556fb9a81bcc1355a61/BPRE0.gba) Press Ctrl+shift+s or open the three dots and download this file. It is 1636 squirrels.
 # Rom bases, tools and engines?
 The most used engine is [Complete fire red upgrade](https://github.com/Skeli789/Complete-Fire-Red-Upgrade) and [Dynamic pokemon expansion](https://github.com/Skeli789/Dynamic-Pokemon-Expansion) combo while using an all in one tool for making rom hacks which is [Hex maniac advance](https://github.com/haven1433/HexManiacAdvance/releases)
+The pack you're downloading already contains most of tools needed for a binary rom hacker.
 # Where to start from?
 Start from mapping, even if your hack doesn't contain new mons its not a worrying thing but maps really make a rom hack heaven. Tiling improves your maps much more. You can try scripting after having a good experenc with mapping. Others thing include UI,overworlds,musics,features,buffers and trainers,teams.
 # Spices for a good rom hack?
