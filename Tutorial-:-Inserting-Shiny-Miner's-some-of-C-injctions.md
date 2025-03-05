@@ -110,7 +110,7 @@ At line:1 char:1") then you need to retry step 5 or contact me on discord.
 - So this is it.
 # Everytime you need to compile these type of C injections, You need to open th powershell window using shift and right click, put a BPRE0.gba and just type make and then enter. That's it. Thanks to anybody who followed this tutorial. For help refer me on discord.
 
-#### 8. Fix is you get some error (definelable missing) like this :
+#### 8. Fix if you get some error (-definelabel missing) like this :
 
 ![image](https://github.com/user-attachments/assets/cc99accc-e010-4a78-a8a8-669fb5482c05)
 
