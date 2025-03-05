@@ -110,5 +110,22 @@ At line:1 char:1") then you need to retry step 5 or contact me on discord.
 - So this is it.
 # Everytime you need to compile these type of C injections, You need to open th powershell window using shift and right click, put a BPRE0.gba and just type make and then enter. That's it. Thanks to anybody who followed this tutorial. For help refer me on discord.
 
+# Fix is you get some error (definelable missing) like this :
+
+![image](https://github.com/user-attachments/assets/cc99accc-e010-4a78-a8a8-669fb5482c05)
+
+Probably to fix this you need to add armips.exe as a variable under system variables.
+We open the eviroment variable like how the last time we opened, then under system we add the following path clicking new in it (not in Path variable this time)
+- Name it ARMIPS
+- In value add this: (Or wherever your armips is, if you're following this tutorial then this path is correct)
+```C:\armips\armips.exe```
+Click ok!
+
+This is how it looks:
+
+![image](https://github.com/user-attachments/assets/7d7e0d95-5576-41c0-ae1d-e985c34ba849)
+
+Just that it, now click ok and try compiling the code. If it still didn't compile then restarting the pc will compile it!!
+Thanks another time! 
 
 
